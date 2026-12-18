@@ -1,0 +1,48 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.6rem 1rem;
+  border-bottom: 1px solid #dee2e6;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+.data-status {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.85rem;
+  color: #495057;
+}
+
+.error {
+  color: #c92a2a;
+}
+
+button {
+  padding: 0.35rem 0.9rem;
+  font: inherit;
+  cursor: pointer;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  flex: 1;
+  min-height: 0;
+}
+
+.list {
+  overflow: auto;
+  border-left: 1px solid #dee2e6;
+}

@@ -1,0 +1,20 @@
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Store</th>
+      <th scope="col">Brand / Operator</th>
+      <th scope="col" class="number">Sales area (est.)</th>
+      <th scope="col" class="number">Revenue</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (row of rows(); track row.id) {
+      <tr>
+        <td>{{ row.name ?? '–' }}</td>
+        <td>{{ row.brandOrOperator ?? '–' }}</td>
+        <td class="number" [attr.title]="row.salesAreaCalculation">{{ row.salesArea }}</td>
+        <td class="number" [attr.title]="row.productivityCalculation">{{ row.productivity }}</td>
+      </tr>
+    }
+  </tbody>
+</table>

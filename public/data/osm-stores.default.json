@@ -1,0 +1,865 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T06:53:59Z",
+    "timestamp_areas_base": "2026-12-18T03:35:33Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 521541199,
+  "lat": 50.1399126,
+  "lon": 8.9019896,
+  "tags": {
+    "addr:city": "Hanau",
+    "addr:country": "DE",
+    "addr:housenumber": "44",
+    "addr:postcode": "63452",
+    "addr:street": "Frankfurter Landstraße",
+    "brand": "Nahkauf",
+    "brand:wikidata": "Q57515238",
+    "name": "Nahkauf Grigorakis GbR",
+    "opening_hours": "Mo-Sa 07:00-21:00",
+    "operator": "Georgios und Petros Grigorakis",
+    "phone": "+49 6181 99520",
+    "shop": "supermarket",
+    "website": "https://www.nahkauf.de/maerkte/hanau-44618183-grigorakis-gbr-georgios-und-petros-gri-frankfurter-landstrasse-44",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1684753287,
+  "lat": 50.1315350,
+  "lon": 8.9113469,
+  "tags": {
+    "addr:city": "Hanau",
+    "addr:country": "DE",
+    "addr:housenumber": "3",
+    "addr:postcode": "63450",
+    "addr:street": "Am Steinheimer Tor",
+    "brand": "Denns BioMarkt",
+    "brand:wikidata": "Q48883773",
+    "brand:wikipedia": "de:Denn’s Biomarkt",
+    "name": "Denns BioMarkt",
+    "opening_hours": "Mo-Sa 09:00-19:00",
+    "operator": "Dennree GmbH",
+    "operator:wikidata": "Q1189641",
+    "organic": "only",
+    "shop": "supermarket",
+    "website": "https://www.denns-biomarkt.de/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2040398310,
+  "lat": 50.1469845,
+  "lon": 8.9325844,
+  "tags": {
+    "addr:city": "Hanau",
+    "addr:country": "DE",
+    "addr:housenumber": "8",
+    "addr:postcode": "63452",
+    "addr:street": "Kinzigbogen",
+    "brand": "Lidl",
+    "brand:wikidata": "Q151954",
+    "brand:wikipedia": "en:Lidl",
+    "check_date": "2025-10-19",
+    "name": "Lidl",
+    "opening_hours": "Mo-Sa 08:00-22:00; PH off",
+    "shop": "supermarket",
+    "website": "https://www.lidl.de/filialen/hanau/kinzigbogen-8.html",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2040398402,
+  "lat": 50.1464908,
+  "lon": 8.9332639,
+  "tags": {
+    "addr:city": "Hanau",
+    "addr:country": "DE",
+    "addr:housenumber": "6",
+    "addr:postcode": "63452",
+    "addr:street": "Kinzigbogen",
+    "brand": "Rewe",
+    "brand:wikidata": "Q16968817",
+    "dog": "no",
+    "level": "0",
+    "name": "Rewe Center",
+    "opening_hours": "Mo-Sa 07:00-22:00; PH off",
+    "phone": "+49 6181 1808976",
+    "shop": "supermarket",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2211092044,
+  "lat": 50.1335192,
+  "lon": 8.9180885,
+  "tags": {
+    "hearing_loop": "no",
+    "name": "Meena Bazar",
+    "shop": "supermarket",
+    "tactile_paving": "no",
+    "tactile_writing:braille": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2478055602,
+  "lat": 50.1332108,
+  "lon": 8.9180862,
+  "tags": {
+    "brand": "Rewe",
+    "brand:wikidata": "Q16968817",
+    "brand:wikipedia": "de:Rewe",
+    "internet_access": "wlan",
+    "name": "REWE Yunus Cifci",
+    "opening_hours": "Mo-Sa 06:00-22:00",
+    "operator": "Rewe",
+    "phone": "+49 6181 923950",
+    "shop": "supermarket",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 2499231386,
+  "lat": 50.1027047,
+  "lon": 8.9446682,
+  "tags": {
+    "addr:city": "Hanau",
+    "addr:country": "DE",
+    "addr:housenumber": "3",
+    "addr:postcode": "63457",
+    "addr:street": "Krotzenburger Straße",
+    "addr:suburb": "Großauheim",
+    "name": "Lebensmittel Hain",
+    "shop": "supermarket",
+    "wheelchair": "limited",
+    "wheelchair:description": "alles sehr vollgestellt"
+  }
+},
+{
+  "type": "node",
+  "id": 2618864733,
+  "lat": 50.1413228,
+  "lon": 8.9285406,
+  "tags": {
+    "name": "Tansas",
+    "shop": "supermarket",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3347664555,
+  "lat": 50.1315880,
+  "lon": 8.9120334,
+  "tags": {
+    "brand": "Kaufland",
+    "brand:wikidata": "Q685967",
+    "brand:wikipedia": "en:Kaufland",
+    "name": "Kaufland",
+    "opening_hours": "Mo-Sa 07:00-22:00",
+    "phone": "+49 6181 9529670",
+    "shop": "supermarket",
+    "website": "https://filiale.kaufland.de/service/filiale/hanau-6000.html",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4968866870,
+  "lat": 50.1120366,
+  "lon": 8.8939305,
+  "tags": {
+    "addr:city": "Hanau",
+    "addr:country": "DE",
+    "addr:housenumber": "18",
+    "addr:postcode": "63456",
+    "addr:street": "Otto-Hahn-Straße",
+    "addr:suburb": "Steinheim",
+    "brand": "ALDI Süd",
+    "brand:wikidata": "Q41171672",
+    "brand:wikipedia": "en:Aldi",
+    "check_date": "2025-12-22",
+    "contact:website": "https://filialen.aldi-sued.de/hessen/hanau/otto-hahn-strasse-18",
+    "name": "ALDI Süd",
+    "opening_hours": "Mo-Sa 08:00-20:00;PH off",
+    "shop": "supermarket",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4968866960,
+  "lat": 50.1123896,
+  "lon": 8.8938514,
+  "tags": {
+    "addr:city": "Hanau",
+    "addr:country": "DE",
+    "addr:housenumber": "18",
+    "addr:postcode": "63456",
+    "addr:street": "Otto-Hahn-Straße",
+    "addr:suburb": "Steinheim",
+    "brand": "REWE",
+    "brand:wikidata": "Q16968817",
+    "brand:wikipedia": "de:Rewe",
+    "name": "REWE Center",
+    "opening_hours": "Mo-Sa 07:00-22:00",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "phone": "+49 6181 9662498",
+    "shop": "supermarket",
+    "toilets:wheelchair": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5554619776,
+  "lat": 50.1038081,
+  "lon": 8.9178702,
+  "tags": {
+    "addr:city": "Hanau",
+    "addr:country": "DE",
+    "addr:housenumber": "7",
+    "addr:postcode": "63456",
+    "addr:street": "Reitweg",
+    "addr:suburb": "Klein-Auheim",
+    "brand": "Rewe",
+    "brand:wikidata": "Q16968817",
+    "brand:wikipedia": "de:Rewe",
+    "name": "REWE Center",
+    "opening_hours": "Mo-Sa 07:00-21:30",
+    "phone": "+49 6181 9889992",
+    "shop": "supermarket",
+    "website": "https://www.rewe.de/marktseite/hanau-klein-auheim/240288/rewe-center-reitweg-7/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6847834888,
+  "lat": 50.1443900,
+  "lon": 8.9208300,
+  "tags": {
+    "addr:city": "Hanau",
+    "addr:country": "DE",
+    "addr:housenumber": "57",
+    "addr:postcode": "63452",
+    "addr:street": "Alter Rückinger Weg",
+    "check_date": "2025-10-19",
+    "contact:facebook": "https://www.facebook.com/Firat-Center-1987179941378084/",
+    "name": "Firat Center 2",
+    "opening_hours": "Mo-Sa 08:00-20:00; PH off",
+    "operator": "Firat Markt",
+    "payment:cash": "yes",
+    "payment:girocard": "yes",
+    "payment:maestro": "yes",
+    "phone": "+49 6181 9880081",
+    "shop": "supermarket",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6884383630,
+  "lat": 50.1407312,
+  "lon": 8.9108965,
+  "tags": {
+    "addr:postcode": "63452",
+    "name": "Imaj Market",
+    "opening_hours": "Mo-Sa 08:00-20:00",
+    "shop": "supermarket",
+    "website": "https://facebook.com/imajcenterhanau"
+  }
+},
+{
+  "type": "node",
+  "id": 7209064481,
+  "lat": 50.1341700,
+  "lon": 8.9194125,
+  "tags": {
+    "check_date:opening_hours": "2026-03-10",
+    "name": "Oriental Food",
+    "opening_hours:signed": "no",
+    "shop": "supermarket",
+    "website": "https://oriental-food.eatbu.com/?lang=de#map"
+  }
+},
+{
+  "type": "node",
+  "id": 7209064482,
+  "lat": 50.1342268,
+  "lon": 8.9194098,
+  "tags": {
+    "name": "Reformhaus Brunzel",
+    "opening_hours": "Mo-Sa 09:00-18:00; PH off",
+    "organic": "only",
+    "shop": "supermarket",
+    "website": "https://reformhaus-brunzel.de/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11521958807,
+  "lat": 50.1788238,
+  "lon": 8.8953481,
+  "tags": {
+    "addr:city": "Hanau",
+    "addr:housenumber": "34",
+    "addr:postcode": "63454",
+    "addr:street": "Lützelbuchener Straße",
+    "brand": "Netto Marken-Discount",
+    "brand:wikidata": "Q879858",
+    "brand:wikipedia": "de:Netto Marken-Discount",
+    "name": "Netto Marken-Discount",
+    "opening_hours": "Mo-Sa 07:00-21:00",
+    "shop": "supermarket",
+    "start_date": "2025-02-18",
+    "website": "https://www.netto-online.de",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12120532939,
+  "lat": 50.1322654,
+  "lon": 8.9186267,
+  "tags": {
+    "fax": "+49 6181 24425",
+    "name": "Reformhaus Herrmann",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-18:00",
+    "phone": "+49 6181 21775",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 12409424873,
+  "lat": 50.1302285,
+  "lon": 8.8904806,
+  "tags": {
+    "name": "Euromarkt",
+    "shop": "supermarket",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12412517118,
+  "lat": 50.1325850,
+  "lon": 8.8893330,
+  "tags": {
+    "brand": "Nahkauf",
+    "brand:wikidata": "Q57515238",
+    "email": "info@1-2-3markt.de",
+    "fax": "+49 6181 9232122",
+    "name": "Nahkauf",
+    "opening_hours": "Mo-Sa 08:00-21:00",
+    "operator": "M&S Markt- und Service-GmbH",
+    "phone": "+49 6181 923210",
+    "shop": "supermarket",
+    "website": "http://www.1-2-3markt.de/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12736664213,
+  "lat": 50.1271154,
+  "lon": 8.9454310,
+  "tags": {
+    "addr:city": "Hanau",
+    "addr:country": "DE",
+    "addr:housenumber": "5",
+    "addr:postcode": "63457",
+    "addr:street": "Alfred-Nobel-Bogen",
+    "addr:suburb": "Wolfgang",
+    "brand": "Penny",
+    "brand:wikidata": "Q284688",
+    "check_date:opening_hours": "2026-11-29",
+    "level": "0",
+    "name": "Penny Pioneer Park",
+    "opening_hours": "Mo-Sa 07:30-21:00",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 13255561407,
+  "lat": 50.1173606,
+  "lon": 8.9608912,
+  "tags": {
+    "brand": "Rewe",
+    "brand:wikidata": "Q16968817",
+    "brand:wikipedia": "en:REWE",
+    "name": "Rewe",
+    "opening_hours": "Mo-Sa 07:00-22:00",
+    "phone": "+49 6181 6750845",
+    "shop": "supermarket",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13255561409,
+  "lat": 50.1170659,
+  "lon": 8.9625695,
+  "tags": {
+    "brand": "Aldi Süd",
+    "brand:wikidata": "Q41171672",
+    "brand:wikipedia": "en:Aldi",
+    "name": "ALDI Süd",
+    "opening_hours": "Mo-Sa 08:00-20:00",
+    "shop": "supermarket",
+    "website": "https://filialen.aldi-sued.de/hessen/hanau/grashuepferweg-5"
+  }
+},
+{
+  "type": "node",
+  "id": 13381249845,
+  "lat": 50.1338721,
+  "lon": 8.9184849,
+  "tags": {
+    "addr:city": "Hanau",
+    "addr:country": "DE",
+    "addr:housenumber": "46",
+    "addr:postcode": "63450",
+    "addr:street": "Langstraße",
+    "hearing_loop": "no",
+    "name": "Meena Bazar",
+    "shop": "supermarket",
+    "tactile_paving": "no",
+    "tactile_writing:braille": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13427211553,
+  "lat": 50.1473976,
+  "lon": 8.9082462,
+  "tags": {
+    "addr:city": "Hanau",
+    "brand": "Aldi Süd",
+    "brand:wikidata": "Q41171672",
+    "brand:wikipedia": "en:Aldi",
+    "name": "Aldi Süd",
+    "opening_hours": "Mo-Sa 08:00-21:00",
+    "phone": "0800 8002534",
+    "shop": "supermarket",
+    "website": "https://filialen.aldi-sued.de/hessen/hanau/heldenbergener-strasse-1",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13427211555,
+  "lat": 50.1486252,
+  "lon": 8.9080043,
+  "tags": {
+    "branch": "gute Lebensmittel",
+    "brand": "Edeka",
+    "brand:wikidata": "Q701755",
+    "check_date": "2026-11-19",
+    "name": "Edeka",
+    "opening_hours": "Mo-Sa 07:00-22:00",
+    "phone": "+496181703130",
+    "shop": "supermarket",
+    "toilets:wheelchair": "yes",
+    "website": "https://www.edeka.de/maerkte/242074/"
+  }
+},
+{
+  "type": "node",
+  "id": 13432916320,
+  "lat": 50.1442458,
+  "lon": 8.9223388,
+  "tags": {
+    "brand": "Netto Marken-Discount",
+    "brand:wikidata": "Q879858",
+    "brand:wikipedia": "de:Netto Marken-Discount",
+    "name": "Netto Marken-Discount",
+    "opening_hours": "Mo-Sa 07:00-21:00; PH off",
+    "shop": "supermarket",
+    "website": "https://www.netto-online.de/filialen/Hanau/Martin-Luther-King-Str-2/4336/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13444949782,
+  "lat": 50.1427567,
+  "lon": 8.9410078,
+  "tags": {
+    "brand": "Penny",
+    "brand:wikidata": "Q284688",
+    "brand:wikipedia": "en:Penny (supermarket)",
+    "name": "PENNY",
+    "opening_hours": "Mo-Sa 07:30-21:00",
+    "shop": "supermarket",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13457738249,
+  "lat": 50.0956689,
+  "lon": 8.9509125,
+  "tags": {
+    "brand": "Edeka",
+    "brand:wikidata": "Q701755",
+    "brand:wikipedia": "de:Edeka",
+    "name": "EDEKA Westphal",
+    "opening_hours": "Mo-Sa 07:00-20:00",
+    "phone": "+49 6181 3074600",
+    "shop": "supermarket",
+    "website": "https://www.edeka.de/eh/s%C3%BCdwest/edeka-westphal-brown-boveri-stra%C3%9Fe-24/index.jsp",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13457738250,
+  "lat": 50.0960567,
+  "lon": 8.9521274,
+  "tags": {
+    "brand": "Lidl",
+    "brand:wikidata": "Q151954",
+    "brand:wikipedia": "en:Lidl",
+    "name": "Lidl",
+    "opening_hours": "Mo-Sa 08:00-20:00",
+    "shop": "supermarket",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13551236636,
+  "lat": 50.1024898,
+  "lon": 8.9212632,
+  "tags": {
+    "brand": "Penny",
+    "brand:wikidata": "Q284688",
+    "brand:wikipedia": "en:Penny (supermarket)",
+    "name": "PENNY Klein-Auheim",
+    "opening_hours": "Mo-Sa 07:30-21:00",
+    "shop": "supermarket",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13584489305,
+  "lat": 50.1250006,
+  "lon": 8.9290882,
+  "tags": {
+    "brand": "Netto Marken-Discount",
+    "brand:wikidata": "Q879858",
+    "brand:wikipedia": "de:Netto Marken-Discount",
+    "check_date:opening_hours": "2025-05-23",
+    "dog": "no",
+    "name": "Netto Marken-Discount",
+    "opening_hours": "Mo-Sa 07:00-22:00",
+    "shop": "supermarket",
+    "website": "https://www.netto-online.de/filialen/Hanau/Dettinger-Str-2-a/8081/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13815817917,
+  "lat": 50.1043052,
+  "lon": 8.9205260,
+  "tags": {
+    "brand": "Lidl",
+    "brand:wikidata": "Q151954",
+    "brand:wikipedia": "en:Lidl",
+    "name": "Lidl",
+    "opening_hours": "Mo-Sa 07:00-21:00",
+    "shop": "supermarket",
+    "toilets:wheelchair": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14279840583,
+  "lat": 50.1400389,
+  "lon": 8.9230041,
+  "tags": {
+    "brand": "Norma",
+    "brand:wikidata": "Q450180",
+    "name": "Norma",
+    "opening_hours": "Mo-Sa 07:00-20:00",
+    "shop": "supermarket",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 41122669,
+  "bounds": {
+    "minlat": 50.1169357,
+    "minlon": 8.9283965,
+    "maxlat": 50.1175851,
+    "maxlon": 8.9298602
+  },
+  "geometry": [
+    { "lat": 50.1175851, "lon": 8.9293586 },
+    { "lat": 50.1172990, "lon": 8.9298602 },
+    { "lat": 50.1172506, "lon": 8.9297926 },
+    { "lat": 50.1170907, "lon": 8.9295704 },
+    { "lat": 50.1172793, "lon": 8.9292455 },
+    { "lat": 50.1172554, "lon": 8.9292085 },
+    { "lat": 50.1173026, "lon": 8.9291315 },
+    { "lat": 50.1169357, "lon": 8.9285279 },
+    { "lat": 50.1170275, "lon": 8.9283965 },
+    { "lat": 50.1175851, "lon": 8.9293586 }
+  ],
+  "tags": {
+    "addr:city": "Hanau",
+    "addr:country": "DE",
+    "addr:housenumber": "1",
+    "addr:postcode": "63457",
+    "addr:street": "Röderseestraße",
+    "brand": "Aldi Süd",
+    "brand:wikidata": "Q41171672",
+    "brand:wikipedia": "en:Aldi",
+    "building": "retail",
+    "building:levels": "1",
+    "dog": "no",
+    "name": "Aldi Süd",
+    "opening_hours": "Mo-Sa 08:00-20:00",
+    "roof:levels": "1",
+    "roof:shape": "saltbox",
+    "shop": "supermarket",
+    "website": "https://filialen.aldi-sued.de/hessen/hanau/roederseestrasse-1",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 42061921,
+  "bounds": {
+    "minlat": 50.1303557,
+    "minlon": 8.8849824,
+    "maxlat": 50.1306993,
+    "maxlon": 8.8857663
+  },
+  "geometry": [
+    { "lat": 50.1306847, "lon": 8.8855971 },
+    { "lat": 50.1306993, "lon": 8.8855971 },
+    { "lat": 50.1306993, "lon": 8.8854211 },
+    { "lat": 50.1306038, "lon": 8.8854218 },
+    { "lat": 50.1306032, "lon": 8.8851966 },
+    { "lat": 50.1306033, "lon": 8.8850976 },
+    { "lat": 50.1306035, "lon": 8.8849824 },
+    { "lat": 50.1305383, "lon": 8.8849824 },
+    { "lat": 50.1305383, "lon": 8.8849934 },
+    { "lat": 50.1303557, "lon": 8.8849934 },
+    { "lat": 50.1303557, "lon": 8.8854323 },
+    { "lat": 50.1304372, "lon": 8.8854323 },
+    { "lat": 50.1304372, "lon": 8.8857663 },
+    { "lat": 50.1305382, "lon": 8.8857663 },
+    { "lat": 50.1305382, "lon": 8.8857552 },
+    { "lat": 50.1306847, "lon": 8.8857552 },
+    { "lat": 50.1306847, "lon": 8.8855971 }
+  ],
+  "tags": {
+    "addr:city": "Hanau",
+    "addr:country": "DE",
+    "addr:housenumber": "1",
+    "addr:postcode": "63454",
+    "addr:street": "Kurt-Schumacher-Platz",
+    "addr:suburb": "Kesselstadt",
+    "brand": "Lidl",
+    "brand:wikidata": "Q151954",
+    "brand:wikipedia": "en:Lidl",
+    "building": "retail",
+    "name": "Lidl",
+    "opening_hours": "Mo-Sa 07:00-21:00",
+    "shop": "supermarket",
+    "website": "https://www.lidl.de/filialen/hanau-kesselstadt/kurt-schumacher-platz-1-7-u-9.html",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 44196305,
+  "bounds": {
+    "minlat": 50.1164655,
+    "minlon": 8.9251859,
+    "maxlat": 50.1168575,
+    "maxlon": 8.9260492
+  },
+  "geometry": [
+    { "lat": 50.1166479, "lon": 8.9251859 },
+    { "lat": 50.1165871, "lon": 8.9252308 },
+    { "lat": 50.1166080, "lon": 8.9252998 },
+    { "lat": 50.1164655, "lon": 8.9254052 },
+    { "lat": 50.1165939, "lon": 8.9258272 },
+    { "lat": 50.1165617, "lon": 8.9258509 },
+    { "lat": 50.1166220, "lon": 8.9260492 },
+    { "lat": 50.1168575, "lon": 8.9258751 },
+    { "lat": 50.1166479, "lon": 8.9251859 }
+  ],
+  "tags": {
+    "addr:city": "Hanau",
+    "addr:country": "DE",
+    "addr:housenumber": "130",
+    "addr:postcode": "63450",
+    "addr:street": "Kinzigheimer Weg",
+    "brand": "Lidl",
+    "brand:wikidata": "Q151954",
+    "building": "retail",
+    "name": "Lidl",
+    "opening_hours": "Mo-Sa 08:00-20:00",
+    "shop": "supermarket",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 116364695,
+  "bounds": {
+    "minlat": 50.1269763,
+    "minlon": 8.9262239,
+    "maxlat": 50.1273183,
+    "maxlon": 8.9268702
+  },
+  "geometry": [
+    { "lat": 50.1273183, "lon": 8.9265505 },
+    { "lat": 50.1273136, "lon": 8.9267239 },
+    { "lat": 50.1272177, "lon": 8.9268520 },
+    { "lat": 50.1272033, "lon": 8.9268702 },
+    { "lat": 50.1270431, "lon": 8.9265860 },
+    { "lat": 50.1270601, "lon": 8.9265629 },
+    { "lat": 50.1269763, "lon": 8.9264009 },
+    { "lat": 50.1271386, "lon": 8.9262239 },
+    { "lat": 50.1271637, "lon": 8.9262718 },
+    { "lat": 50.1271640, "lon": 8.9262857 },
+    { "lat": 50.1271625, "lon": 8.9263409 },
+    { "lat": 50.1271624, "lon": 8.9265492 },
+    { "lat": 50.1273183, "lon": 8.9265505 }
+  ],
+  "tags": {
+    "addr:city": "Hanau",
+    "addr:country": "DE",
+    "addr:housenumber": "28",
+    "addr:postcode": "63450",
+    "addr:street": "Willy-Brandt-Straße",
+    "building": "retail",
+    "building:levels": "1",
+    "name": "Firat Center",
+    "opening_hours": "Mo-Fr 08:30-20:00; Sa 08:30-18:00",
+    "roof:levels": "0",
+    "shop": "supermarket",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 193427435,
+  "bounds": {
+    "minlat": 50.0937978,
+    "minlon": 8.9522885,
+    "maxlat": 50.0941917,
+    "maxlon": 8.9530228
+  },
+  "geometry": [
+    { "lat": 50.0941650, "lon": 8.9522885 },
+    { "lat": 50.0939180, "lon": 8.9523208 },
+    { "lat": 50.0938555, "lon": 8.9523290 },
+    { "lat": 50.0938742, "lon": 8.9526736 },
+    { "lat": 50.0937978, "lon": 8.9526836 },
+    { "lat": 50.0938089, "lon": 8.9528887 },
+    { "lat": 50.0938780, "lon": 8.9528796 },
+    { "lat": 50.0938857, "lon": 8.9530228 },
+    { "lat": 50.0941623, "lon": 8.9529866 },
+    { "lat": 50.0941515, "lon": 8.9527857 },
+    { "lat": 50.0941917, "lon": 8.9527804 },
+    { "lat": 50.0941650, "lon": 8.9522885 }
+  ],
+  "tags": {
+    "addr:city": "Hanau",
+    "addr:country": "DE",
+    "addr:housenumber": "2",
+    "addr:postcode": "63457",
+    "addr:street": "Philipp-Heck-Straße",
+    "addr:suburb": "Großauheim",
+    "brand": "Aldi Süd",
+    "brand:wikidata": "Q41171672",
+    "brand:wikipedia": "en:Aldi",
+    "building": "retail",
+    "name": "Aldi Süd",
+    "opening_hours": "Mo-Sa 08:00-20:00",
+    "shop": "supermarket",
+    "toilets:wheelchair": "no",
+    "website": "https://filialen.aldi-sued.de/hessen/hanau/philipp-heck-strasse-2",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 198965644,
+  "bounds": {
+    "minlat": 50.1338763,
+    "minlon": 8.9126621,
+    "maxlat": 50.1341088,
+    "maxlon": 8.9134229
+  },
+  "geometry": [
+    { "lat": 50.1340382, "lon": 8.9134200 },
+    { "lat": 50.1340371, "lon": 8.9132717 },
+    { "lat": 50.1341088, "lon": 8.9132704 },
+    { "lat": 50.1341079, "lon": 8.9131439 },
+    { "lat": 50.1340309, "lon": 8.9131453 },
+    { "lat": 50.1340306, "lon": 8.9131137 },
+    { "lat": 50.1340945, "lon": 8.9131126 },
+    { "lat": 50.1340937, "lon": 8.9130129 },
+    { "lat": 50.1340919, "lon": 8.9127684 },
+    { "lat": 50.1340343, "lon": 8.9127691 },
+    { "lat": 50.1340338, "lon": 8.9126621 },
+    { "lat": 50.1339565, "lon": 8.9126634 },
+    { "lat": 50.1338921, "lon": 8.9126643 },
+    { "lat": 50.1338954, "lon": 8.9129452 },
+    { "lat": 50.1338763, "lon": 8.9129455 },
+    { "lat": 50.1338798, "lon": 8.9134229 },
+    { "lat": 50.1340382, "lon": 8.9134200 }
+  ],
+  "tags": {
+    "addr:city": "Hanau",
+    "addr:country": "DE",
+    "addr:housenumber": "9",
+    "addr:postcode": "63450",
+    "addr:street": "Am Frankfurter Tor",
+    "brand": "Netto Marken-Discount",
+    "brand:wikidata": "Q879858",
+    "building": "retail",
+    "contact:website": "https://www.netto-online.de/filialen/hanau/am-frankfurter-tor-9/3789",
+    "name": "Netto Marken-Discount",
+    "opening_hours": "Mo-Sa 07:00-21:00; Su, PH off",
+    "shop": "supermarket",
+    "wheelchair": "yes"
+  }
+}
+
+  ]
+}

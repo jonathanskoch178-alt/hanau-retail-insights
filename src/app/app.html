@@ -1,0 +1,27 @@
+<header>
+  <h1>{{ areaName }} Supermarkets</h1>
+
+  <div class="data-status">
+    @if (analysis.snapshot(); as snapshot) {
+      <span>
+        {{ analyses().length }} stores · OSM data from {{ snapshot.osmTimestamp | date: 'dd.MM.yyyy HH:mm' }}
+        ({{ analysis.origin() === 'live' ? 'live' : 'bundled default' }})
+      </span>
+    }
+    @if (analysis.syncState(); as state) {
+      @if (state.status === 'failed') {
+        <span class="error" role="alert">Sync failed: {{ state.message }}</span>
+      }
+    }
+    <button type="button" (click)="analysis.sync()" [disabled]="analysis.syncState().status === 'syncing'">
+      {{ analysis.syncState().status === 'syncing' ? 'Syncing…' : 'Sync' }}
+    </button>
+  </div>
+</header>
+
+<main>
+  <app-store-map [analyses]="analyses()" />
+  <section class="list" aria-label="Store list">
+    <app-store-list [analyses]="analyses()" />
+  </section>
+</main>
