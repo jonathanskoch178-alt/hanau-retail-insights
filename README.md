@@ -6,7 +6,7 @@ The figures are estimates built on public data and stated assumptions. They are 
 
 ## Running it
 
-Requirements: Node.js 20+ and npm.
+Requirements: Node.js 22.22 or newer (or 24.15+) and npm.
 
 ```
 npm install
